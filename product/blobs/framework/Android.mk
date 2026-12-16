@@ -26,5 +26,6 @@ LOCAL_PRODUCT_MODULE := true
 LOCAL_MODULE_STEM := com.google.android.dialer.support.jar
 LOCAL_SRC_FILES := $(LOCAL_MODULE).jar
 LOCAL_ENFORCE_USES_LIBRARIES := false
+LOCAL_DEX_PREOPT := false
 LOCAL_REQUIRED_MODULES := com.google.android.dialer.support
 include $(BUILD_PREBUILT)
