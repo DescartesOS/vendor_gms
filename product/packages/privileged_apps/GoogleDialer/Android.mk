@@ -30,4 +30,6 @@ LOCAL_OVERRIDES_PACKAGES := Dialer
 LOCAL_OPTIONAL_USES_LIBRARIES := wear-sdk org.apache.http.legacy androidx.window.extensions androidx.window.sidecar
 LOCAL_USES_LIBRARIES := com.google.android.dialer.support
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
+LOCAL_DEX_PREOPT := false
+LOCAL_ENFORCE_USES_LIBRARIES := false
 include $(BUILD_PREBUILT)
